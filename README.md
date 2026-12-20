@@ -7,7 +7,7 @@ Um glossário de Git escrito por quem está aprendendo a usá-lo.
 - Nicolas Lemes (lsNicol)
 - Clarice Pombo (claricepombo)
   
-## Como contribuir
+## Como contribui
 
 1. Crie um branch com o seu nome.
 2. Escreva ou edite um arquivo em `glossario/`.
